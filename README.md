@@ -29,6 +29,6 @@ Cada item é exibido em um card rolável e pode ser removido individualmente da 
 
 ## Informações do Aluno
 
-- **Aluno:** Henry
-- **Disciplina:** Laboratório de Programação para Dispositivos Móveis (LPDM)
-- **Turma:** Módulo 3º
+- **Aluno:** Thierry Henry Moreira Pimenta Silva
+- **Disciplina:** Laboratorio de Programacao para Dispositivos Moveis
+- **Turma:** 3º Periodo
